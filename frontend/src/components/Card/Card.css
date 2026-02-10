@@ -1,0 +1,80 @@
+.card {
+    background: var(--bg-secondary);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-xl);
+    transition: var(--transition);
+    box-shadow: var(--shadow-md);
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-xl), var(--accent-glow);
+    border-color: rgba(99, 102, 241, 0.4);
+}
+
+.card-header {
+    margin-bottom: var(--spacing-lg);
+    border-bottom: 1px solid var(--bg-tertiary);
+    padding-bottom: var(--spacing-md);
+}
+
+.card-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin: 0;
+    line-height: 1.2;
+    font-family: 'Outfit', sans-serif;
+}
+
+.card-subtitle {
+    color: var(--text-secondary);
+    font-size: 0.9375rem;
+    margin-top: var(--spacing-xs);
+    font-weight: 500;
+}
+
+.card-body {
+    flex: 1;
+    color: var(--text-secondary);
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.card-footer {
+    margin-top: var(--spacing-xl);
+    padding-top: var(--spacing-md);
+    border-top: 1px solid var(--bg-tertiary);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.card-clickable {
+    cursor: pointer;
+}
+
+.card-compact {
+    padding: var(--spacing-md);
+}
+
+.card-compact .card-header {
+    margin-bottom: var(--spacing-sm);
+    padding-bottom: var(--spacing-xs);
+}
+
+.card-compact .card-title {
+    font-size: 1.25rem;
+}
+
+/* Glass Variant */
+.card-glass {
+    background: var(--glass-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}

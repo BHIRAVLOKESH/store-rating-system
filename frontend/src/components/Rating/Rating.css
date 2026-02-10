@@ -1,0 +1,64 @@
+.rating-display {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.rating-container {
+    display: inline-flex;
+    gap: 4px;
+}
+
+.rating-star {
+    cursor: pointer;
+    font-size: 1.5rem;
+    color: var(--bg-tertiary);
+    transition: var(--transition-fast);
+    position: relative;
+    line-height: 1;
+    user-select: none;
+}
+
+.rating-star.filled {
+    color: #facc15;
+    /* Yellow-400 */
+    filter: drop-shadow(0 0 4px rgba(250, 204, 21, 0.4));
+}
+
+.rating-star:not(.readonly):hover {
+    transform: scale(1.2) rotate(5deg);
+    color: #fde047;
+}
+
+.rating-star.readonly {
+    cursor: default;
+}
+
+.rating-star.readonly:hover {
+    transform: none;
+}
+
+/* Size Variants */
+.rating-small .rating-star {
+    font-size: 0.875rem;
+}
+
+.rating-large .rating-star {
+    font-size: 2.75rem;
+    gap: 8px;
+}
+
+.rating-value {
+    font-weight: 800;
+    color: var(--text-primary);
+    font-size: 0.95rem;
+    background: var(--bg-tertiary);
+    padding: 0.125rem 0.5rem;
+    border-radius: var(--radius-sm);
+}
+
+.rating-count {
+    color: var(--text-muted);
+    font-size: 0.875rem;
+    font-weight: 500;
+}
